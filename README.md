@@ -1,6 +1,6 @@
 # A level flashcards
 
-Install Hashcards: [[github.com/eudoxia0/hashcards]]
+Install Hashcards: [github.com/eudoxia0/hashcards](https://github.com/eudoxia0/hashcards)
 
 Navigate to relevant folder
 Then run:
