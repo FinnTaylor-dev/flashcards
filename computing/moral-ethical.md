@@ -1,7 +1,3 @@
----
-name = "Moral and Ethical"
----
-
 Q: What is the focus of OCR Computer Science A Level topic 1.5.2?
 A: Moral, social, ethical and cultural opportunities and risks of digital technology.
 
