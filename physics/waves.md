@@ -14,7 +14,7 @@ A: The oscillations are perpendicular to the direction of wave travel.
 ---
 
 Q: Give two examples of transverse waves.
-A: Electromagnetic waves and waves on the surface of water.
+A: Electromagnetic waves, waves on the surface of water, vibrating springs, Seismic-S waves and 'mexican' waves.
 
 ---
 
