@@ -47,7 +47,7 @@ A: Its ability to polarize and strengthen the charge storage capability of the c
 ---
 
 Q: Which of Kirchhoff's laws is used to derive the formula for capacitors in series?
-A: Kirchhoff's voltage law.
+A: Kirchhoff's second law (Voltage law)
 
 ---
 
