@@ -52,7 +52,7 @@ A: Kirchhoff's second law (Voltage law)
 ---
 
 Q: What is the formula for the total capacitance ($C_T$) of capacitors connected in series?
-A: $\frac{1}{C_T} = \frac{1}{C_1} + \frac{1}{C_2} + \frac{1}{C_3} + \dots$
+A: $\frac{1}{C_T} = \frac{1}{C_1} + \frac{1}{C_2} + \frac{1}{C_3} + \dots + \frac{1}{C_n}$
 
 ---
 
