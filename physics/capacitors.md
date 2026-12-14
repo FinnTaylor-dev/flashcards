@@ -66,7 +66,7 @@ A: Kirchhoff's current law.
 ---
 
 Q: What is the formula for the total capacitance ($C_T$) of capacitors connected in parallel?
-A: $C_T = C_1 + C_2 + C_3 + \dots$
+A: $C_T = C_1 + C_2 +\dots + C_n$
 
 ---
 
