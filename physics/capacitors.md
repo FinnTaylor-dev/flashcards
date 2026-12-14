@@ -42,7 +42,7 @@ A: When the potential difference between the plates equals the electromotive for
 ---
 
 Q: What does the electrical permittivity of a dielectric describe?
-A: Its ability to polarize and strengthen the charge storage capability of the capacitor.
+A: how easily the material becomes electrically polarized—and how much it reduces or alters an electric field—when an external electric field is applied.
 
 ---
 
